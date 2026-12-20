@@ -1454,8 +1454,7 @@ export default function Home() {
 
               <li>
                 <a
-                  href="https://fundament-studio.de"
-                  target="_blank"
+                  href="https://fundament-studio.de" target="_blank"
                   rel="noopener noreferrer"
                   className="
                     transition-colors
@@ -1468,8 +1467,7 @@ export default function Home() {
 
               <li>
                 <a
-                  href="https://codex.fundament-studio.de"
-                  target="_blank"
+                  href="https://codex.fundament-studio.de" target="_blank"
                   rel="noopener noreferrer"
                   className="
                     transition-colors
@@ -1482,8 +1480,7 @@ export default function Home() {
 
               <li>
                 <a
-                  href="https://instagram.com/fundament.studio/"
-                  target="_blank"
+                  href="https://instagram.com/fundament.studio/" target="_blank"
                   rel="noopener noreferrer"
                   className="
                     transition-colors
@@ -1496,8 +1493,7 @@ export default function Home() {
 
               <li>
                 <a
-                  href="https://github.com/sophie-ischenko"
-                  target="_blank"
+                  href="https://github.com/sophie-ischenko" target="_blank"
                   rel="noopener noreferrer"
                   className="
                     transition-colors
@@ -1505,6 +1501,32 @@ export default function Home() {
                   "
                 >
                   GitHub ↗
+                </a>
+              </li>
+
+              <li>
+                <a
+                  href="https://fundament-studio.de/impressum" target="_blank"
+                  rel="noopener noreferrer"
+                  className="
+                    transition-colors
+                    hover:text-brand-blue
+                  "
+                >
+                  Impressum ↗
+                </a>
+              </li>
+
+              <li>
+                <a
+                  href="https://fundament-studio.de/datenschutz" target="_blank"
+                  rel="noopener noreferrer"
+                  className="
+                    transition-colors
+                    hover:text-brand-blue
+                  "
+                >
+                  Datenschutz ↗
                 </a>
               </li>
 
@@ -1537,7 +1559,7 @@ export default function Home() {
               "
             >
               <img
-                src="./Logo_Fundament.svg"
+                src="/Logo_Fundament.svg"
                 alt="Fundament Studio"
                 className="h-32 w-auto md:h-40"
               />
