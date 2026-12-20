@@ -59,4 +59,4 @@ Dieses GitHub-Profil dokumentiert die Informatik-Ebene hinter dem Design. Es die
 
 ## Web Presence
 
-[Fundament Studio](https://fundament-studio.de) · [Codex Journal](https://codex.fundament-studio.de) · [Hub](https://sophie-ischenko.de) · [LinkedIn](https://www.linkedin.com/in/sophie-ischenko/) · [Instagram](https://www.instagram.com/fundament.studio/)
+[Fundament Studio](https://fundament-studio.de) · [Hub](https://sophie-ischenko.de) · [LinkedIn](https://www.linkedin.com/in/fundament-studio/) · [Instagram](https://www.instagram.com/fundament.studio/)
