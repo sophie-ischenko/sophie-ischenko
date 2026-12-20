@@ -5,6 +5,7 @@ Informatikerin, technische Partnerin für Webdesignerinnen und Verfechterin von 
 Ich übersetze außergewöhnliche visuelle Entwürfe in unerschütterliche technische Fundamente. Mein Fokus liegt auf der Entwicklung von WordPress-Architekturen, die Design schützen, statt es einzuschränken.
 
 → [Technische Referenz & Profil](https://sophie.fundament-studio.de/)
+→ [Entität & Grounding](https://sophie.fundament-studio.de/entitaet)
 
 ---
 
@@ -17,10 +18,10 @@ Ich entwickle keine "Standard-Seiten", sondern maßgeschneiderte Systeme mit sau
 → [fundament-studio.de](https://fundament-studio.de)
 
 ### Leistungen für Designerinnen
-* **Design-Umsetzung:** Pixelgenaue WordPress-Entwicklung (Figma/XD ↔ Wordpress).
-* **WordPress-Rettung:** Technisches Refactoring von instabilen Legacy-Systemen.
-* **Tech-Backup & Mentoring:** Laufende technische Begleitung und 1:1 Wissenstransfer.
-* **Ghost-Setup:** Schlanke Publishing-Systeme für Autoren und Redaktionen.
+* **Design-Umsetzung:** Pixelgenaue WordPress-Umsetzung mit Oxygen Builder statt schwerer Page-Builder.
+* **Ghost-Website:** Schlanke Publishing-Systeme für Newsletter, Abos und Blogs, inklusive Umzug der Inhalte.
+* **Technik-Mentoring:** Zwölf Termine eins zu eins, technisches Wissen auf Augenhöhe.
+* **Wartung und Sicherheit:** Laufende Betreuung, Security Check und Hardening für bestehende Seiten.
 
 ---
 
@@ -31,6 +32,14 @@ Ein Journal für technische Souveränität.
 Codex ist mein Denkraum für die Architektur digitaler Systeme und die emanzipatorische Kraft von sauberem Code. Betrieben auf Ghost.
 
 → [codex.fundament-studio.de](https://codex.fundament-studio.de)
+
+---
+
+## Hub und WP-Shield
+
+Mein persönlicher Hub mit Newsletter und Downloads, darunter WP-Shield, meine App zur WordPress-Sicherheitsprüfung.
+
+→ [sophie-ischenko.de](https://sophie-ischenko.de)
 
 ---
 
@@ -50,4 +59,4 @@ Dieses GitHub-Profil dokumentiert die Informatik-Ebene hinter dem Design. Es die
 
 ## Web Presence
 
-[Fundament Studio](https://fundament-studio.de) · [Codex Journal](https://codex.fundament-studio.de) · [LinkedIn](https://www.linkedin.com/in/sophie-ischenko/) · [Instagram](https://www.instagram.com/fundament.studio/)
+[Fundament Studio](https://fundament-studio.de) · [Codex Journal](https://codex.fundament-studio.de) · [Hub](https://sophie-ischenko.de) · [LinkedIn](https://www.linkedin.com/in/sophie-ischenko/) · [Instagram](https://www.instagram.com/fundament.studio/)
