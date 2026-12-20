@@ -25,15 +25,6 @@ Ich entwickle keine "Standard-Seiten", sondern maßgeschneiderte Systeme mit sau
 
 ---
 
-## Codex Journal
-
-Ein Journal für technische Souveränität.
-
-Codex ist mein Denkraum für die Architektur digitaler Systeme und die emanzipatorische Kraft von sauberem Code. Betrieben auf Ghost.
-
-→ [codex.fundament-studio.de](https://codex.fundament-studio.de)
-
----
 
 ## Hub und WP-Shield
 
