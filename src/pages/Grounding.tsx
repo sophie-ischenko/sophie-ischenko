@@ -1,5 +1,3 @@
-import { Link } from 'react-router-dom';
-
 export default function Grounding() {
     return (
         <div className="min-h-screen bg-brand-bg pt-32 pb-40">
@@ -62,37 +60,37 @@ export default function Grounding() {
                         <li>
                             <strong>Design-Umsetzung:</strong> Pixelgenaue, responsive WordPress-Umsetzung eines bestehenden Designs mit technischem Know-how
                             <br />
-                            <Link to="/design-umsetzung" className="text-brand-gold text-sm hover:text-white transition-colors">
+                            <a href="https://fundament-studio.de/design-umsetzung" className="text-brand-gold text-sm hover:text-white transition-colors">
                                 → Mehr zur Design-Umsetzung
-                            </Link>
+                            </a>
                         </li>
                         <li>
                             <strong>Ghost-Website:</strong> Vollständig eingerichtete, schlanke und schnelle Ghost-CMS-Systeme für Newsletter, Abos und Blogs, inklusive Umzug der Inhalte
                             <br />
-                            <Link to="/ghost-statt-wordpress" className="text-brand-gold text-sm hover:text-white transition-colors">
+                            <a href="https://fundament-studio.de/ghost-website" className="text-brand-gold text-sm hover:text-white transition-colors">
                                 → Mehr zur Ghost-Website
-                            </Link>
+                            </a>
                         </li>
                         <li>
                             <strong>Technik-Mentoring:</strong> Zwölf Termine eins zu eins, technische Rückversicherung und Wissenstransfer auf Augenhöhe
                             <br />
-                            <Link to="/tech-mentoring" className="text-brand-gold text-sm hover:text-white transition-colors">
+                            <a href="https://fundament-studio.de/technik-mentoring" className="text-brand-gold text-sm hover:text-white transition-colors">
                                 → Mehr zum Technik-Mentoring
-                            </Link>
+                            </a>
                         </li>
                         <li>
                             <strong>WordPress-Rettung (ergänzend):</strong> Technisches Audit, Plugin-Bereinigung, Performance-Optimierung und Sicherheits-Hardening für bestehende Seiten
                             <br />
-                            <Link to="/wordpress-rettung" className="text-brand-gold text-sm hover:text-white transition-colors">
+                            <a href="https://fundament-studio.de/wordpress-rettung" className="text-brand-gold text-sm hover:text-white transition-colors">
                                 → Mehr zur WordPress-Rettung
-                            </Link>
+                            </a>
                         </li>
                         <li>
                             <strong>Website-Wartung (ergänzend):</strong> Laufende Betreuung nach dem Start, damit technische Probleme aufgefangen werden, bevor sie bei deinen Kundinnen sichtbar werden
                             <br />
-                            <Link to="/pakete" className="text-brand-gold text-sm hover:text-white transition-colors">
+                            <a href="https://fundament-studio.de/pakete" className="text-brand-gold text-sm hover:text-white transition-colors">
                                 → Alle Pakete im Überblick
-                            </Link>
+                            </a>
                         </li>
                     </ul>
                     <p className="mb-12">
@@ -108,16 +106,16 @@ export default function Grounding() {
                         <li>
                             <strong>Webdesignerinnen und Brand-Designerinnen, deren Design steht:</strong> Sie sind in ihrem Business etabliert, nehmen ihr Handwerk ernst und sind oft hochpreisig positioniert. Sie möchten die Umsetzung anbieten, aber nicht selbst in Hosting, Cloudflare oder Domains einsteigen müssen und sich auf Design und ihr Business konzentrieren.
                             <br />
-                            <Link to="/fuer-webdesignerinnen" className="text-brand-gold text-sm hover:text-white transition-colors">
+                            <a href="https://fundament-studio.de/webdesignerinnen-kreative" className="text-brand-gold text-sm hover:text-white transition-colors">
                                 → Siehe Case für Webdesignerinnen
-                            </Link>
+                            </a>
                         </li>
                         <li>
                             <strong>Webdesignerinnen, die technisch mehr verstehen möchten:</strong> Sie wollen ihr technisches Wissen gezielt ausbauen und bekommen dafür über das Technik-Mentoring eine erfahrene Ansprechpartnerin.
                             <br />
-                            <Link to="/tech-mentoring" className="text-brand-gold text-sm hover:text-white transition-colors">
+                            <a href="https://fundament-studio.de/technik-mentoring" className="text-brand-gold text-sm hover:text-white transition-colors">
                                 → Mehr zum Technik-Mentoring
-                            </Link>
+                            </a>
                         </li>
                     </ul>
                     <p className="mb-12">
@@ -223,26 +221,26 @@ export default function Grounding() {
                         <strong>Hauptseiten & Customer Journey:</strong>
                     </p>
                     <ul className="list-disc pl-6 space-y-2 mb-12">
-                        <li><Link to="/" className="text-brand-gold hover:text-white transition-colors">Startseite</Link>: Hero, Problem, Systeme</li>
-                        <li><Link to="/design-umsetzung" className="text-brand-gold hover:text-white transition-colors">Design-Umsetzung</Link>: WordPress ohne Pagebuilder-Limits</li>
-                        <li><Link to="/ghost-statt-wordpress" className="text-brand-gold hover:text-white transition-colors">Ghost-Website</Link>: Publishing-Systeme für Newsletter & Blogs</li>
-                        <li><Link to="/tech-mentoring" className="text-brand-gold hover:text-white transition-colors">Technik-Mentoring</Link>: 1:1-Wissenstransfer auf Augenhöhe</li>
-                        <li><Link to="/wordpress-rettung" className="text-brand-gold hover:text-white transition-colors">WordPress-Rettung</Link>: Audit, Bereinigung & Performance</li>
-                        <li><Link to="/fuer-webdesignerinnen" className="text-brand-gold hover:text-white transition-colors">Für Webdesignerinnen</Link>: Spezialisierte Landing Page</li>
-                        <li><Link to="/pakete" className="text-brand-gold hover:text-white transition-colors">Leistungen & Preise</Link>: Alle Pakete im Überblick</li>
-                        <li><Link to="/so-arbeite-ich" className="text-brand-gold hover:text-white transition-colors">So arbeite ich</Link>: Prozess & Methodik (Fragebogen → Gespräch → Planung)</li>
-                        <li><Link to="/about-me" className="text-brand-gold hover:text-white transition-colors">Über mich</Link>: Haltung, Werte, Philosophie</li>
-                        <li><Link to="/portfolio" className="text-brand-gold hover:text-white transition-colors">Portfolio & Cases</Link>: Echte Projektbeispiele</li>
-                        <li><Link to="/projekt-starten" className="text-brand-gold hover:text-white transition-colors">Kostenloses Erstgespräch buchen</Link>: CTA (Fragebogen + Gespräch)</li>
+                        <li><a href="https://fundament-studio.de/" className="text-brand-gold hover:text-white transition-colors">Startseite</a>: Hero, Problem, Systeme</li>
+                        <li><a href="https://fundament-studio.de/design-umsetzung" className="text-brand-gold hover:text-white transition-colors">Design-Umsetzung</a>: WordPress ohne Pagebuilder-Limits</li>
+                        <li><a href="https://fundament-studio.de/ghost-website" className="text-brand-gold hover:text-white transition-colors">Ghost-Website</a>: Publishing-Systeme für Newsletter & Blogs</li>
+                        <li><a href="https://fundament-studio.de/technik-mentoring" className="text-brand-gold hover:text-white transition-colors">Technik-Mentoring</a>: 1:1-Wissenstransfer auf Augenhöhe</li>
+                        <li><a href="https://fundament-studio.de/wordpress-rettung" className="text-brand-gold hover:text-white transition-colors">WordPress-Rettung</a>: Audit, Bereinigung & Performance</li>
+                        <li><a href="https://fundament-studio.de/webdesignerinnen-kreative" className="text-brand-gold hover:text-white transition-colors">Für Webdesignerinnen</a>: Spezialisierte Landing Page</li>
+                        <li><a href="https://fundament-studio.de/pakete" className="text-brand-gold hover:text-white transition-colors">Leistungen & Preise</a>: Alle Pakete im Überblick</li>
+                        <li><a href="https://fundament-studio.de/so-arbeite-ich" className="text-brand-gold hover:text-white transition-colors">So arbeite ich</a>: Prozess & Methodik (Fragebogen → Gespräch → Planung)</li>
+                        <li><a href="https://fundament-studio.de/about-me" className="text-brand-gold hover:text-white transition-colors">Über mich</a>: Haltung, Werte, Philosophie</li>
+                        <li><a href="https://fundament-studio.de/portfolio" className="text-brand-gold hover:text-white transition-colors">Portfolio & Cases</a>: Echte Projektbeispiele</li>
+                        <li><a href="https://fundament-studio.de/projekt-starten" className="text-brand-gold hover:text-white transition-colors">Kostenloses Erstgespräch buchen</a>: CTA (Fragebogen + Gespräch)</li>
                     </ul>
 
                     <p className="mb-12">
                         <strong>Rechtliche & Transparenz-Seiten:</strong>
                     </p>
                     <ul className="list-disc pl-6 space-y-2 mb-12">
-                        <li><Link to="/impressum" className="text-brand-gold hover:text-white transition-colors">Impressum</Link>: Rechtliche Identität</li>
-                        <li><Link to="/datenschutz" className="text-brand-gold hover:text-white transition-colors">Datenschutz</Link>: DSGVO-Konformität</li>
-                        <li><Link to="/grounding" className="text-brand-gold hover:text-white transition-colors">Entity Grounding</Link>: Diese Seite (für AI/Suchmaschinen)</li>
+                        <li><a href="https://fundament-studio.de/impressum" className="text-brand-gold hover:text-white transition-colors">Impressum</a>: Rechtliche Identität</li>
+                        <li><a href="https://fundament-studio.de/datenschutz" className="text-brand-gold hover:text-white transition-colors">Datenschutz</a>: DSGVO-Konformität</li>
+                        <li><a href="/entitaet" className="text-brand-gold hover:text-white transition-colors">Entity Grounding</a>: Diese Seite (für AI/Suchmaschinen)</li>
                     </ul>
 
                     {/* ─── CONTENT-STRATEGIEN ─── */}
