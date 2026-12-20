@@ -484,7 +484,7 @@ export default function Home() {
             </motion.div>
 
 
-            {/* Codex */}
+                       {/* Hub */}
 
             <motion.div
               initial={{
@@ -564,7 +564,7 @@ export default function Home() {
                     text-brand-text/60
                   "
                 >
-                  Codex Journal
+                  Mein Hub
                 </p>
 
                 <h3
@@ -578,9 +578,9 @@ export default function Home() {
                     md:text-5xl
                   "
                 >
-                  Struktur
+                  Hier schreibe
                   <br />
-                  verstehen
+                  ich weiter
                 </h3>
 
                 <p
@@ -605,18 +605,20 @@ export default function Home() {
                     text-brand-text/80
                   "
                 >
-                  Ein Journal über die technischen
-                  Entscheidungen hinter dem Web. Systeme,
-                  Infrastruktur, Publishing und die Frage,
-                  wem digitale Strukturen eigentlich gehören.
+                  Auf sophie-ischenko.de sammle ich, was ich
+                  unterwegs lerne. Ich schreibe über die
+                  technischen Entscheidungen hinter dem Web und
+                  darüber, wem digitale Strukturen eigentlich
+                  gehören. Dort findest du auch meine Downloads,
+                  zum Beispiel WP-Shield, und kannst meinen
+                  Newsletter abonnieren.
                 </p>
 
                 <ul className="space-y-4 font-body text-brand-text/75">
 
                   {[
                     'Technik verständlich erklärt',
-                    'Infrastruktur & Publishing',
-                    'WordPress, Ghost & moderne Systeme',
+                    'Newsletter und Downloads',
                   ].map((item) => (
                     <li
                       key={item}
@@ -630,7 +632,7 @@ export default function Home() {
                 </ul>
 
                 <a
-                  href="https://codex.fundament-studio.de"
+                  href="https://sophie-ischenko.de"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="
@@ -651,7 +653,7 @@ export default function Home() {
                     hover:text-brand-pink
                   "
                 >
-                  Codex Journal
+                  Zum Hub
                   <ArrowUpRight className="h-4 w-4" />
                 </a>
 
